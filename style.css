@@ -1,0 +1,183 @@
+/* ------------------------------------------- Header ------------------------------------------------- */
+
+header nav {
+  background-color: #121212
+}
+
+header nav a img {
+  width: 50px;
+}
+
+header button {
+  background: linear-gradient(90deg, #ff8c00, #ff0080);
+}
+
+header nav form button {
+  padding: 5px 10px;
+  border-radius: 20px 0px 0px 20px;
+  font-size: 1.5rem;
+}
+
+header nav form .search {
+  border-radius: 0px 20px 20px 0px;
+  font-size: 1.5rem;
+}
+
+header nav ul li button {
+  border-radius: 20px;
+  font-size: 1.5rem;
+}
+
+
+
+/* ------------------------------------------- Slider ------------------------------------------------ */
+
+section {
+  background-color: #3B3C36;
+  margin-top:77px;
+}
+
+/* ----------------------------------------- Main --------------------------------------------------- */
+
+main {
+  background-color: #333333
+}
+
+main h2 {
+  font-weight: 500;
+  margin: 30px 15px;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #ff5722;
+
+}
+
+main .cardContainer .card {
+  background: linear-gradient(135deg, #403e3e, #2b2b2b);
+  /* border: 1px solid #fff; */
+  margin: 0px 10px;
+  cursor: pointer;
+}
+
+main .cardContainer .card img {
+  width: 300px;
+  height: 200px !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+main .cardContainer .card h4 {
+  margin-top: 1rem;
+  padding: .3rem;
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: #ff5722;
+}
+
+main .cardContainer .card p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: #ddd;
+}
+
+main .cardContainer .card:hover {
+  transform: scale(1.1);
+  transition: .2s ease-in-out;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --------------------------------------------- Footer --------------------------------------------- */
+
+.footer {
+  background: linear-gradient(135deg, #1d1f21, #292b2f);
+  color: #fff;
+  padding: 40px 20px;
+  font-family: 'Arial', sans-serif;
+  padding-top: 50px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-logo {
+  font-size: 1.8em;
+  color: #ff5722;
+  margin-bottom: 15px;
+}
+
+.footer-title {
+  font-size: 1.4em;
+  margin-bottom: 15px;
+  border-left: 4px solid #ff5722;
+  padding-left: 10px;
+}
+
+.footer-text {
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: #c2c2c2;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ff5722;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icon {
+  font-size: 1.4em;
+  color: #ff5722;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  font-size: 0.9em;
+  text-align: center;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  color: #888;
+}

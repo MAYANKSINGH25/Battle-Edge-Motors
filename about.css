@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+html {
+  font-size: 12px;
+  background-color: #2B2B2B;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", serif;
+}
+
+/* ------------------------------------------- Header ------------------------------------------------- */
+
+header nav {
+  background-color: #121212
+}
+
+header nav a img {
+  width: 50px;
+}
+
+header button {
+  background: linear-gradient(90deg, #ff8c00, #ff0080);
+}
+
+header nav form button {
+  padding: 5px 10px;
+  border-radius: 20px 0px 0px 20px;
+  font-size: 1.5rem;
+}
+
+header nav form .search {
+  border-radius: 0px 20px 20px 0px;
+  font-size: 1.5rem;
+}
+
+header nav ul li button {
+  border-radius: 20px;
+  font-size: 1.5rem;
+}
+
+
+
+main {
+    margin-top: 4.6rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 2rem;
+    box-sizing: border-box;
+    position: relative;
+    backdrop-filter: blur(8px);  
+    border-radius: 15px;  
+}
+
+.hero-section {
+    margin-top: 5rem;
+    text-align: center;
+    color: #fff;
+    padding: 5rem 2rem;
+    background-color: rgba(0, 0, 0, 0.7); 
+    width: 100%;
+    max-width: 800px;
+    animation: fadeIn 1.5s ease-out;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hero-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #ff8c00, #ff0080); /* Gradient effect */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subheading {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.hero-section:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.para-section {
+    margin-top: 3rem;
+    text-align: center;
+    color: #f2e7e7;
+    font-size: 2rem;
+    font-weight: 300;
+    padding: 4rem 3rem;
+    background: rgba(0, 0, 0, 0.6);  /* Slightly transparent background */
+    backdrop-filter: blur(10px);  /* Glassmorphism effect */
+    border-radius: 15px;
+    width: 100%;
+    max-width: 1000px;
+    animation: slideIn 1s ease-out;
+}
+
+.para-section h3 {
+    font-size: 3rem;
+    color: #ff8c00;
+    margin-bottom: 2rem;
+}
+
+.para-section ul {
+    list-style: none;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.para-section ul li {
+    font-size: 1.5rem;
+    line-height: 2;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.para-section ul li::before {
+    content: '➤';
+    position: absolute;
+    left: 0;
+    color: #ff5722;
+}
+
+.end-about-section {
+    margin-top: 3rem;
+    background-color: #333;
+    padding: 4rem 2rem;
+    text-align: center;
+    border-top: 2px solid #ff5722;
+}
+
+.end-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #ff5722;
+}
+
+.end-text {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin: 1rem 0;
+    color: #b0b0b0;
+}
+
+.end-about-section a.btn {
+    background-color: #ff5722;
+    color: white;
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 2rem;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.end-about-section a.btn:hover {
+    background-color: #d45d13;
+    transform: scale(1.1);
+}
+
+/* Keyframes for animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-heading {
+        font-size: 2.5rem;
+    }
+    .hero-subheading {
+        font-size: 1.2rem;
+    }
+    .para-section {
+        font-size: 1.5rem;
+    }
+    button, a.btn {
+        font-size: 1.2rem;
+        padding: 0.8rem 1.5rem;
+    }
+}

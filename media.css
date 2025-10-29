@@ -1,0 +1,42 @@
+/* ----------------------------------------- For Index Page ---------------------------------------- */
+@media (min-width:768px) {
+    section .carousel-inner img {
+        margin: auto;
+        height: 450px !important;
+        width: 100% !important;
+    }
+}
+
+@media (max-width:768px) {
+    header #show {
+        display: none;
+    }
+
+    main {
+        margin-top: 0;
+    }
+
+    .para-section ul li {
+        padding: 0px;
+    }
+
+    section {
+        margin-top: 6rem;
+    }
+}
+
+@media (max-width:400px) {
+    header nav form .search {
+        width: 14rem;
+        margin-right: 5px;
+    }
+}
+@media (max-width: 576px) {
+    .custom-offcanvas {
+      width: 280px !important;
+    }
+  
+    .offcanvas-body ul li a {
+      font-size: 14px;
+    }
+  }
